@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShinyClean Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
+  <!-- SwiperJS Styles -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- Header -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-600">ShinyClean</h1>
+      <nav class="space-x-6 hidden md:flex">
+        <a href="#services" class="hover:text-blue-600">Services</a>
+        <a href="#gallery" class="hover:text-blue-600">Gallery</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </nav>
+      <a href="#book" class="bg-blue-600 text-white px-4 py-2 rounded-lg">Book Now</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-black-50 py-20 text-center">
+    <h1 class="text-4xl md:text-6xl font-bold text-black-500 animate-fadeInUp">
+  Professional Cleaning Services
+   <p class="text-lg mb-6">Making your home & office shine, one service at a time.</p>
+</h1>
+
+<style>
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeInUp {
+  animation: fadeInUp 1.5s ease-out forwards;
+}
+</style>
+ <div class="flex justify-center gap-4">
+  <a href="mailto:davieskibet54@gmail.com?subject=Free%20Quote%20Request" 
+     class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+    <i class="fab fa-email text-xl"></i>Email Quote
+  </a>
+  <a href="https://wa.me/25490264792?text=Hi%20ShinyClean%2C%20I%20need%20a%20free%20quote." 
+     target="_blank"
+     class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition flex items-center justify-center gap-2">
+    <i class="fab fa-whatsapp text-xl"></i> WhatsApp Quote
+  </a>
+</div>
+
+</a>
+
+    <h2 class="text-4xl font-bold mb-4"></h2>
+  </section>
+
+  <!-- Services -->
+  <div class="grid md:grid-cols-3 gap-8">
+  <div class="bg-white p-6 rounded-2xl shadow-lg text-center">
+    <i class="fas fa-home text-blue-600 text-4xl mb-4"></i>
+    <h3 class="font-bold text-xl mb-2">Home Cleaning</h3>
+    <p>Detailed cleaning for sparkling homes.</p>
+  </div>
+  <div class="bg-white p-6 rounded-2xl shadow-lg text-center">
+    <i class="fas fa-building text-blue-600 text-4xl mb-4"></i>
+    <h3 class="font-bold text-xl mb-2">Office Cleaning</h3>
+    <p>Professional cleaning for productive spaces.</p>
+  </div>
+  <div class="bg-white p-6 rounded-2xl shadow-lg text-center">
+    <i class="fas fa-broom text-blue-600 text-4xl mb-4"></i>
+    <h3 class="font-bold text-xl mb-2">Deep Cleaning</h3>
+    <p>Thorough cleaning for a fresh start.</p>
+  </div>
+</div>
+
+
+  <!-- 🚀 Gallery with Carousel -->
+  <section id="gallery" class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-8">Our Work</h2>
+
+      <!-- Swiper Container -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="download (1).jpeg" alt="Before cleaning" class="rounded-2xl shadow-lg w-full h-80 object-cover">
+          </div>
+          <div class="swiper-slide">
+            <img src="download (2).jpeg" alt="After cleaning" class="rounded-2xl shadow-lg w-full h-80 object-cover">
+          </div>
+          <div class="swiper-slide">
+            <img src="download (3).jpeg" alt="Deep cleaning" class="rounded-2xl shadow-lg w-full h-80 object-cover">
+          </div>
+          <div class="swiper-slide">
+            <img src="download (5).jpeg" alt="Office cleaning" class="rounded-2xl shadow-lg w-full h-80 object-cover">
+          </div>
+          <div class="swiper-slide">
+            <img src="download.jpeg" alt="Carpet cleaning" class="rounded-2xl shadow-lg w-full h-80 object-cover">
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+    <!--testimonioals-->
+  <section id="testimonials" class="py-16 bg-white text-center">
+  <h2 class="text-3xl font-bold mb-10">What Our Clients Say</h2>
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div class="bg-gray-100 p-6 rounded-lg shadow-lg">
+      <p class="italic mb-4">“ShinyClean transformed my home! The team was professional and quick.”</p>
+      <h4 class="font-bold">– Mary, Nairobi</h4>
+    </div>
+    <div class="bg-gray-100 p-6 rounded-lg shadow-lg">
+      <p class="italic mb-4">“I booked on WhatsApp and they arrived the same day. Highly recommend!”</p>
+      <h4 class="font-bold">– James, Eldoret</h4>
+    </div>
+    <div class="bg-gray-100 p-6 rounded-lg shadow-lg">
+      <p class="italic mb-4">“Affordable and reliable service. My office has never been this clean.”</p>
+      <h4 class="font-bold">– Sarah, Mombasa</h4>
+    </div>
+  </div>
+</section>
+<!--blogs-->
+<section id="blog" class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-10">Cleaning Tips & Blog</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <article class="bg-white shadow-lg p-6 rounded-lg">
+        <img src="kitchen.jpeg" alt="Blog" class="rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">5 Hacks for a Cleaner Kitchen</h3>
+        <p class="text-gray-600">Simple tips to keep your kitchen spotless every day...</p>
+        <a href="#" class="text-blue-600 mt-3 inline-block">Read More</a>
+      </article>
+      <article class="bg-white shadow-lg p-6 rounded-lg">
+        <img src="stain.jpeg" alt="Blog" class="rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">How to Remove Tough Stains</h3>
+        <p class="text-gray-600">Learn the best methods to deal with stubborn stains...</p>
+        <a href="#" class="text-blue-600 mt-3 inline-block">Read More</a>
+      </article>
+      <article class="bg-white shadow-lg p-6 rounded-lg">
+        <img src="eco.jpeg" alt="Blog" class="rounded-lg mb-4">
+        <h3 class="font-bold text-xl mb-2">Eco-Friendly Cleaning</h3>
+        <p class="text-gray-600">Discover natural cleaning solutions safe for your family...</p>
+        <a href="#" class="text-blue-600 mt-3 inline-block">Read More</a>
+      </article>
+    </div>
+  </div>
+</section>
+<!--faqs-->
+<section id="faqs" class="py-16 bg-white">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+    <div class="space-y-6">
+      <div class="border-b pb-4">
+        <h3 class="font-semibold text-lg flex items-center"><i class="fas fa-question-circle mr-2 text-blue-600"></i> How do I book a service?</h3>
+        <p class="text-gray-600 mt-2">You can book directly via our WhatsApp button, call us, or use the contact form.</p>
+      </div>
+      <div class="border-b pb-4">
+        <h3 class="font-semibold text-lg flex items-center"><i class="fas fa-question-circle mr-2 text-blue-600"></i> Do you bring your own cleaning supplies?</h3>
+        <p class="text-gray-600 mt-2">Yes! Our team comes fully equipped with eco-friendly cleaning materials.</p>
+      </div>
+      <div class="border-b pb-4">
+        <h3 class="font-semibold text-lg flex items-center"><i class="fas fa-question-circle mr-2 text-blue-600"></i> What areas do you cover?</h3>
+        <p class="text-gray-600 mt-2">We currently serve Nairobi, Mombasa, Kisumu, Eldoret, and Nakuru.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Booking Form -->
+  <section id="quote" class="py-16 bg-gray-50">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-6">Get a Free Quote</h2>
+    <p class="text-gray-600 mb-10">Choose your preferred way to reach us and we’ll send you a free estimate.</p>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- Email Quote Form -->
+      <div class="bg-white p-6 shadow-lg rounded-lg">
+        <h3 class="font-bold text-xl mb-4 flex items-center justify-center">
+          <i class="fas fa-envelope text-blue-600 mr-2"></i> Request via Email
+        </h3>
+        <form action="https://formspree.io/f/your-form-id" method="POST" class="space-y-4">
+          <input type="text" name="name" placeholder="Your Name" required 
+            class="w-full p-3 border rounded-lg">
+          <input type="email" name="email" placeholder="Your Email" required 
+            class="w-full p-3 border rounded-lg">
+          <select name="service" class="w-full p-3 border rounded-lg" required>
+            <option value="">Select Service</option>
+            <option>Home Cleaning</option>
+            <option>Office Cleaning</option>
+            <option>Carpet Cleaning</option>
+            <option>Deep Cleaning</option>
+          </select>
+          <textarea name="message" rows="3" placeholder="Tell us what you need..." 
+            class="w-full p-3 border rounded-lg"></textarea>
+          <button type="submit" 
+            class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700">
+            Get Free Quote
+          </button>
+        </form>
+      </div>
+
+      <!-- WhatsApp Quote -->
+      <div class="bg-white p-6 shadow-lg rounded-lg flex flex-col items-center justify-center">
+        <h3 class="font-bold text-xl mb-6 flex items-center">
+          <i class="fab fa-whatsapp text-green-600 mr-2"></i> Request via WhatsApp
+        </h3>
+        <p class="text-gray-600 mb-6">Click below to chat with us instantly and get your quote.</p>
+        <a href="https://wa.me/25490264792?text=Hello%20ShinyClean%2C%20I%20would%20like%20a%20free%20quote%20for%20your%20services." 
+          target="_blank" 
+          class="bg-green-600 text-white px-6 py-3 rounded-lg text-lg font-semibold hover:bg-green-700 flex items-center">
+          <i class="fab fa-whatsapp text-2xl mr-2"></i> Chat on WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-gray-100 text-center">
+  <h2 class="text-3xl font-bold mb-6">Get in Touch</h2>
+  <p class="mb-4 flex items-center justify-center text-lg">
+    <i class="fas fa-envelope text-blue-600 mr-2"></i> 
+    Email: <a href="mailto:davieskibet54@gmail.com" class="ml-1 text-blue-600">davieskibet54@gmail.com</a>
+  </p>
+  <p class="mb-6 flex items-center justify-center text-lg">
+    <i class="fas fa-phone text-green-600 mr-2"></i> 
+    Phone: <a href="tel:+25490264792" class="ml-1 text-blue-600">+25490264792</a>
+  </p>
+  <a href="https://wa.me/25490264792?text=Hello%20ShinyClean,%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+     target="_blank"
+     class="inline-flex items-center bg-green-600 text-white py-3 px-6 rounded-lg text-lg shadow-lg hover:bg-green-700 transition">
+    <i class="fab fa-whatsapp text-2xl mr-2"></i> Book on WhatsApp
+  </a>
+</section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-10">
+  <div class="max-w-6xl mx-auto text-center">
+    <h3 class="text-xl font-bold mb-4">Follow Us</h3>
+    <div class="flex justify-center space-x-6 mb-6">
+      <a href="https://facebook.com/yourpage" target="_blank" class="text-blue-500 hover:text-blue-400 text-2xl">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a href="https://instagram.com/yourpage" target="_blank" class="text-pink-500 hover:text-pink-400 text-2xl">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://x.com/yourpage" target="_blank" class="text-white hover:text-gray-400 text-2xl">
+        <i class="fab fa-x-twitter"></i>
+      </a>
+      <a href="https://tiktok.com/@yourpage" target="_blank" class="text-white hover:text-gray-400 text-2xl">
+        <i class="fab fa-tiktok"></i>
+        <a href="https://snapchat.com/@yourpage" target="_blank" class="text-white hover:text-gray-400 text-2xl">
+        <i class="fab fa-snapchat"></i>
+      </a>
+      <a href="https://pinterest.com/@yourpage" target="_blank" class="text-white hover:text-gray-400 text-2xl">
+        <i class="fab fa-pinterest"></i>
+      <a href="https://wa.me/25490264792" target="_blank" class="text-green-500 hover:text-green-400 text-2xl">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+    
+    <p class="text-gray-400">&copy; 2025 ShinyClean Services. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <!-- SwiperJS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Init Carousel -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      loop: true,
+      slidesPerView: 1,
+      spaceBetween: 20,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      breakpoints: {
+        768: { slidesPerView: 2 },
+        1024: { slidesPerView: 3 },
+      },
+    });
+  </script>
+</body>
+</html>

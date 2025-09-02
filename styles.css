@@ -1,0 +1,9 @@
+/* Add custom styles if needed */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}   
